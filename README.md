@@ -19,4 +19,6 @@ transfer learning (MobileNetV3-Small, PyTorch), with a Gradio demo.
 Open the notebook in Google Colab with a GPU and run the cells in order.
 
 ## Data
-PlantVillage and PlantDoc.
+Datasets are not included in this repository.
+- [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset)
+- [PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset)
